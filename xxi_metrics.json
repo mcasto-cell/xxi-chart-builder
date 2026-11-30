@@ -1,31 +1,5 @@
 ﻿[
     {
-        "date":  "2026-07-07",
-        "market_cap":  1907304374.8656,
-        "mnav_outstanding":  0.6841017298054165,
-        "nav":  2788042029.0825853,
-        "treasury_holdings_btc":  43514,
-        "volume":  5364369.916783461,
-        "shares_outstanding":  346807836,
-        "stock_close":  5.5000,
-        "btc_price":  64072.299238925065496162154709,
-        "nav_per_share":  8.039155231436539109802582431,
-        "share_premium":  -0.3158485137228542316711409828
-    },
-    {
-        "date":  "2026-07-08",
-        "market_cap":  1829515377.2508,
-        "mnav_outstanding":  0.6636682803486783,
-        "nav":  2756671414.655539,
-        "treasury_holdings_btc":  43514,
-        "volume":  4201652.033494932,
-        "shares_outstanding":  346807836,
-        "stock_close":  5.2400,
-        "btc_price":  63351.367712817461047019350094,
-        "nav_per_share":  7.948699909582028590611199454,
-        "share_premium":  -0.3407726974717884192025946301
-    },
-    {
         "date":  "2026-07-09",
         "market_cap":  1813770301.4963999,
         "mnav_outstanding":  0.6696091602662201,
@@ -1292,11 +1266,37 @@
         "mnav_outstanding":  0.5436206358004994,
         "nav":  2684215677.0811086,
         "treasury_holdings_btc":  43840,
-        "volume":  4910758.161371933,
+        "volume":  4912596.742285025,
         "shares_outstanding":  346659785,
         "stock_close":  4.2700,
         "btc_price":  61227.547378674922445255474453,
         "nav_per_share":  7.7430835453876156993520318487,
         "share_premium":  -0.4485401100258636704296233174
+    },
+    {
+        "date":  "2026-11-25",
+        "market_cap":  1487482471.4564998,
+        "mnav_outstanding":  0.5677780086186696,
+        "nav":  2619831076.366188,
+        "treasury_holdings_btc":  43840,
+        "volume":  6121178.617782267,
+        "shares_outstanding":  346659785,
+        "stock_close":  4.5200,
+        "btc_price":  59758.920537549908759124087591,
+        "nav_per_share":  7.5573550487437935727099121117,
+        "share_premium":  -0.4019071525888772317195706951
+    },
+    {
+        "date":  "2026-11-27",
+        "market_cap":  1549499906.993,
+        "mnav_outstanding":  0.584105102378782,
+        "nav":  2652775845.789781,
+        "treasury_holdings_btc":  43840,
+        "volume":  7307595.339144523,
+        "shares_outstanding":  346659785,
+        "stock_close":  4.4200,
+        "btc_price":  60510.397942285150547445255474,
+        "nav_per_share":  7.6523899239993499678654678679,
+        "share_premium":  -0.4224026684607328359100065464
     }
 ]
